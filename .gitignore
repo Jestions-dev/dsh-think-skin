@@ -10,3 +10,6 @@ refs/
 assets/蓝色大肥鱼/
 assets/ClaudeCode/_src/
 assets/ClaudeCode/candidates/
+
+# Python 缓存
+tools/__pycache__/

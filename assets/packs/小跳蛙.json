@@ -1,0 +1,132 @@
+{
+ "id": "小跳蛙",
+ "slug": "xiao-tiao-wa",
+ "name": "小跳蛙",
+ "author": "Jestions",
+ "description": "池塘、荷叶、和一只总在跳的蛙。七只蛙，一句话，跳一下就好了。",
+ "appearance": {
+  "gradient": [
+   "#a8e6a1",
+   "#2f8f43"
+  ],
+  "mode": "sweep",
+  "speed": 3
+ },
+ "cover": "小跳蛙gif.gif",
+ "cutout": true,
+ "fallbackTexts": [
+  "正在蹦跶",
+  "呱",
+  "跳一下就好了",
+  "在荷叶上想事情",
+  "正在池塘里泡着",
+  "等一下，我在数荷叶",
+  "正在练习起跳",
+  "蛙蛙正在赶来",
+  "小跳蛙正在思考",
+  "这一跳跳得有点远"
+ ],
+ "music": {
+  "file": "你今天听小跳蛙了吗_音频.mp4",
+  "ext": ".m4a",
+  "name": "你今天听小跳蛙了吗"
+ },
+ "settings": {
+  "musicEnabled": true,
+  "musicVolume": 0.32
+ },
+ "images": [
+  {
+   "source": "小跳蛙gif.gif",
+   "name": "小跳蛙",
+   "useFallback": true,
+   "texts": [
+    "呱",
+    "正在蹦跶",
+    "小跳蛙在此",
+    "跳一跳就过去了",
+    "这一跳有点远"
+   ]
+  },
+  {
+   "source": "金色青蛙.gif",
+   "name": "金色青蛙",
+   "useFallback": false,
+   "texts": [
+    "金蛙加持",
+    "闪闪发光地想",
+    "这一跳是金色的",
+    "好运蛙在此"
+   ]
+  },
+  {
+   "source": "奶蛙.gif",
+   "name": "奶蛙",
+   "useFallback": false,
+   "dropFrames": [
+    35,
+    36
+   ],
+   "texts": [
+    "奶乎乎地在想",
+    "慢慢来嘛",
+    "软软的思考中",
+    "别急，先趴一会儿"
+   ]
+  },
+  {
+   "source": "圣诞帽青蛙.gif",
+   "name": "圣诞帽青蛙",
+   "useFallback": false,
+   "dropFrames": [
+    175
+   ],
+   "texts": [
+    "圣诞快乐",
+    "戴着帽子的蛙也想放假",
+    "蛙也想收礼物",
+    "Merry Christmas 呱"
+   ]
+  },
+  {
+   "source": "爱音青蛙.gif",
+   "name": "粉蛙",
+   "useFallback": false,
+   "texts": [
+    "粉色蛙蛙出动",
+    "爱音在想事情",
+    "粉粉的思考中",
+    "今天也要元气满满"
+   ]
+  },
+  {
+   "source": "白厄.gif",
+   "name": "白厄",
+   "useFallback": false,
+   "texts": [
+    "白厄微微一笑",
+    "紫色的蛙在想",
+    "别催，在想了",
+    "这一跳有点帅",
+    "咕咕嘎嘎",
+    "baby我去吧，瞬间就爱上雷神",
+    "isolation",
+    "爱上雷神",
+    "阿格莱亚女士，我的蓝紫审美才是对的",
+    "嗨，搭档",
+    "又见面了，搭档"
+   ]
+  },
+  {
+   "source": "阿米娅青蛙.gif",
+   "name": "阿米娅与蛙",
+   "useFallback": false,
+   "texts": [
+    "阿米娅带着蛙来了",
+    "博士稍等",
+    "蛙在背包里",
+    "马上就到"
+   ]
+  }
+ ]
+}
