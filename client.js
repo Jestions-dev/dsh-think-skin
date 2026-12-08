@@ -330,6 +330,9 @@ window.__ModuleLoader__.load({
         : (mode === 'glyph' ? '' : '#e5c07b')
 
       const existing = row.querySelector('span[' + SPIN_ATTR + ']')
+      // 从图片套组切过来时，上一套的 <img> 还挂在行上。两条渲染路径各管各的，
+      // 谁也不清对方 —— 不清的话图标会叠成两个（一行宽一倍），而且切回去也不消失。
+      for (const stale of row.querySelectorAll('img[' + ICON_ATTR + ']')) stale.remove()
       if (existing !== null) {
         // 配置变了就地更新；已经画出来的标记不会自己重建
         const signature = [frames.join(''), interval, cool, hot, fixed, mode].join('|')
@@ -456,6 +459,8 @@ window.__ModuleLoader__.load({
 
     function swapIcon(row, src) {
       const existing = row.querySelector(`img[${ICON_ATTR}]`)
+      // 从字符转圈（ClaudeCode）切回来时，那个 <span> 还在行上；不删就会图 + 字并排。
+      for (const stale of row.querySelectorAll('span[' + SPIN_ATTR + ']')) stale.remove()
       if (existing !== null) {
         if (existing.getAttribute('src') !== src) existing.src = src
         return
